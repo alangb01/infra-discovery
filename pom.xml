@@ -106,6 +106,13 @@
         </dependencies>
     </dependencyManagement>
 
+    <distributionManagement>
+        <repository>
+            <id>dummy</id>
+            <url>file:./dummy</url>
+        </repository>
+    </distributionManagement>
+
     <build>
         <plugins>
             <plugin>
