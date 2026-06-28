@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: infra-discovery
+
+  config:
+    import: "configserver:http://localhost:8888"
