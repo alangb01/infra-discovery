@@ -29,8 +29,8 @@
     <properties>
         <java.version>17</java.version>
         <spring-cloud.version>2025.0.3</spring-cloud.version>
-        <springdoc.version>2.6.0</springdoc.version>
-        <project.deploy.directory>C:/micro/proyecto/SERVICIOS/infra</project.deploy.directory>
+        <springdoc.version>2.8.3</springdoc.version>
+        <project.deploy.directory>/micro/proyecto/SERVICIOS/infra</project.deploy.directory>
     </properties>
     <dependencies>
         <dependency>
